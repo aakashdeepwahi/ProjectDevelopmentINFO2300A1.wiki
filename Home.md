@@ -1,0 +1,4 @@
+# Welcome to the ProjectDevelopmentINFO2300A1 wiki!
+
+## Why someone will use a private repository than a public one?
+The Capstone customer wants a private repository so that their code can be safe before getting the application or software published.  If the customer needs the files to be safe as their is some crucial and important data they choose the public repository otherwise they will choose a public repository. Here we have taken the example of a private messenger Signal they have taken their software as a open source public repository because they want people to work in that. If a capstone client want public to access the data or the code they can use a open source public repository.
